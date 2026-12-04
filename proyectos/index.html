@@ -19,7 +19,6 @@
         <nav>
             <a href="../index.html">Inicio</a>
             <a href="index.html"><strong>Proyectos</strong></a>
-            <a href="../contacto/index.html">Contacto</a>
             <a href="#" onclick="alert('Actualmente, el currículum no está disponible.')">Currículum</a>
             <button id="cambiarcolor" onclick="cambiarEstilo()"><img id="cambiar_img" src="../assets/modoclaro.png" alt="Cambiar Estilo"></button>
 
@@ -30,8 +29,8 @@
   <main>
   <h1>Mis Proyectos Destacados</h1>
 
-  <button class="cambiarslider" onclick="cambiarslider(1)">Ver Proyectos Completados</button>
-  <button class="cambiarslider" onclick="cambiarslider(2)">Ver Proyectos En Proceso</button>
+  <button class="cambiarslider seleccionado" id="proyectos1" onclick="cambiarslider(1)">Ver Proyectos Completados</button>
+  <button class="cambiarslider" id="proyectos2" onclick="cambiarslider(2)">Ver Proyectos En Proceso</button>
 
   <div class="slider" id="carrusel1"> <!--El slider es un contenedor, y las imagenes estan del tamaño del contenedor para que no se vea las otras imagenes-->
   
@@ -427,6 +426,8 @@
   {
     if (aux == 1)
     {
+      document.getElementById("proyectos1").classList.add("seleccionado");
+      document.getElementById("proyectos2").classList.remove("seleccionado");
       if (carrusel1.classList.contains('invisible'))
       {
         carrusel1.classList.remove('invisible');
@@ -455,6 +456,8 @@
     }
     else
     {
+      document.getElementById("proyectos2").classList.add("seleccionado");
+      document.getElementById("proyectos1").classList.remove("seleccionado");
       if (carrusel2.classList.contains('invisible'))
       {
         carrusel2.classList.remove('invisible');

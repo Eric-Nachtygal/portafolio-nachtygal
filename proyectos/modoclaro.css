@@ -84,10 +84,10 @@ dialog video
     margin-top: 0;
   }
 
-  .cambiarslider:hover
+  .cambiarslider:hover, .cambiarslider.seleccionado
   {
-    transform: scale(1.1);
-    background-color: rgb(130, 130, 130);
+    background-color: rgb(195, 195, 195);
+    color: black;
   }
 
 .probar:hover
@@ -131,8 +131,9 @@ header
     margin-top: 0%;
     top: 0;
     width: 100%;
-    border-bottom-left-radius: 10px;
-    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding-bottom: 1rem;
 }
 footer, aside
 {
