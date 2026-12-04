@@ -1,8 +1,9 @@
 - Mejorar imagenes del index
-- Mejorar pagina contacto
-- Hacer version web de Shoot N Dodge
+- Hacer version web de Shoot N Dodge (no creo que sea posible se corrompieron todos los archivos)
 - Agregar hipervinculos de proyectos ya completados
 - Hacerla responsive (aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa)
+- Cambiar proyectos de completados y en proceso a software y musica
+- Agregar CV
 
 HECHO:
 - Cambiar página proyectos (separar secciones, agregar proyectos en proceso)
