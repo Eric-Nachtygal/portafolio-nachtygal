@@ -4,6 +4,7 @@
 - Hacerla responsive (aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa)
 - Cambiar proyectos de completados y en proceso a software y musica
 - Agregar CV
+- Proyectos: Software (Khaos Doom, Shoot N Dodge, Proyectos en C#, Xenochron, Portafolio) y musica (ost de kd, ost de snd, xenochron, otros)
 
 HECHO:
 - Cambiar página proyectos (separar secciones, agregar proyectos en proceso)
