@@ -66,8 +66,8 @@ dialog video
 
 .cerrarModal
 {
-  background-color: white;
-  color: black;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
   max-width: 5%;
   max-height: fit-content;
   align-content: center;
@@ -75,15 +75,15 @@ dialog video
   display: flex;
   position: fixed;
   right: 50%;
+  transform: translateX(-50%);
   padding: 5px;
-  margin: auto;
   font-size: 100%;
 }
 
 .cerrarModal:hover
 {
   font-size: 100%;
-  transform: scale(1.1);
+  transform: scale(1.1), translateX(-50%);
   color: rgb(130, 130, 130);
 }
 
@@ -389,6 +389,16 @@ nav
     transition: all 1s ease;
 }
 
+#cerrarModal2
+{
+  top: 32rem;
+}
+
+#modal2 .textomodal
+{
+  margin-top: 4rem;
+}
+
 /*Para que sea responsive*/
 @media screen and (max-width: 767px) 
 {
@@ -436,7 +446,9 @@ nav
     max-width: 25%;
     max-height: 1%;
     display: flex;
-    right: 40%;
+    right: 50%;
+    transform: translateX(-50%);
+    position: fixed;
     margin: auto;
     margin-top: 6%;
   }

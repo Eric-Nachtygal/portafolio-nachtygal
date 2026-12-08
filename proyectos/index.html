@@ -45,18 +45,22 @@
     </div>
 
     <div id="slide-3">
-      <img src="../assets/consola.png" alt="Proyectos en C#">    
+      <img src="../assets/xenochron.png" alt="XENOCHRON">
     </div>
-  
+
     <div id="slide-4">
-      <img src="../assets/portafolio.png" alt="Esta Página">
+      <img src="../assets/mepkart.png" alt="MEPKart">
     </div>
 
     <div id="slide-5">
-      <img src="../assets/xenochron.png" alt="Esta Página">
+      <img src="../assets/consola.png" alt="Proyectos en C#">    
+    </div>
+  
+    <div id="slide-6">
+      <img src="../assets/portafolio.png" alt="Esta Página">
     </div>
 
-    <div id="slide-6">
+    <div id="slide-7">
       <img src="../assets/khaosdoom.png" alt="Khaos Doom">
     </div>
 
@@ -72,13 +76,22 @@
 <div class="slider invisible" id="carrusel2">
   <div class="slides" id="slider2">
   <div id="slide-1b">
-      <img src="../assets/portafolio.png" alt="Esta Página">
+      <img src="../assets/kdost.png" alt="Soundtrack de Khaos Doom">
     </div>
     <div id="slide-2b">
-      <img src="../assets/supermechs.png" alt="Esta Página">
+      <img src="../assets/sndost.png" alt="Soundtrack de Shoot N' Dodge">
     </div>
     <div id="slide-3b">
-      <img src="../assets/portafolio.png" alt="Esta Página">
+      <img src="../assets/xcost.png" alt="Soundtrack de XENOCHRON">
+    </div>
+    <div id="slide-4b">
+      <img src="../assets/mkost.png" alt="Soundtrack de MEPKart">
+    </div>
+    <div id="slide-5b">
+      <img src="../assets/otrosost.png" alt="Otras Canciones">
+    </div>
+    <div id="slide-6b">
+      <img src="../assets/kdost.png" alt="Soundtrack de Khaos Doom">
     </div>
     </div>
     <br>
@@ -113,24 +126,20 @@
   </dialog>
 
   <dialog id="modal2" class="modaltitulo"> <!--Con el modal pasa lo mismo que con el título-->
-    <h1 id="modaltitulo2">MI PORTAFOLIO</h1>
-    <video controls src="../assets/video_portafolio.webm" id="video" poster="../assets/portafolio.png"></video>
+    <h1 id="modaltitulo2">KHAOS DOOM - SOUNDTRACK</h1>
+    <video controls src="../assets/video_kdost.webm" id="video2" poster="../assets/kdost.png"></video>
     <div class="textomodal">
     <h3>Descripción:</h3>
-      <div id="descripcion2">Este sitio que está visitando actualmente. Lo guardé en esta sección porque sigo actualizandolo y mejorandolo. Actualmente estoy haciendo disponibles a los proyectos terminados desde esta misma página.</div>
+      <div id="descripcion2">El Soundtrack que compuse para Khaos Doom. Incluye 4 canciones.</div>
     
-    <h3>Tecnologías Usadas:</h3>
-      <div id="tecnologia2">HTML - CSS - JavaScript</div>
+    <h3>Herramientas Usadas:</h3>
+      <div id="tecnologia2">FL Studio - Instrumentos Virtuales</div>
 
       <h3>Compañeros de Trabajo:</h3>
         <div id="compas2">Trabajo Individual</div>
 
       <h3>Año de creación:</h3>
-        <div id="año2">2026</div>
-
-      <h3>Probar Proyecto:</h3>
-      <button onclick="" id="probar2" class="probar">Ya está en la página</button>
-      <button onclick="" id="descargar2" class="probar">Descarga (No disponible)</button>
+        <div id="año2">2025</div>
     </div>
     <button id="cerrarModal2" class="cerrarModal">Cerrar</button>
   </dialog>
@@ -201,6 +210,7 @@
   const cerrar = document.getElementById("cerrarModal");
   const cerrar2 = document.getElementById("cerrarModal2");
   const video = document.getElementById("video");
+  const video2 = document.getElementById("video2");
   const carrusel1 = document.getElementById("carrusel1");
   const carrusel2 = document.getElementById("carrusel2");
   //para cuando se abre el modal, hace una animación cambiando la clase del modal
@@ -275,18 +285,18 @@
     num += aux;
     if (num == 0) //para que no busque una diapositiva negativa
     {
-      num = 5;
+      num = 6;
     }
-    else if (num == 6) //para que no busque una diapositiva más grande que el limite
+    else if (num == 7) //para que no busque una diapositiva más grande que el limite
     {
       num = 1;
     }
     switch (num)
     {
         case 1:
-        if (prev_num == 5)
+        if (prev_num == 6)
         {
-          document.getElementById('slide-6').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+          document.getElementById('slide-7').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
           setTimeout(() => 
           {
           document.getElementById('slide-1').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});;
@@ -330,6 +340,39 @@
         break;
         case 3:
         document.getElementById('slide-3').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        document.getElementById("titulo").innerHTML = "XENOCHRON";
+        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
+        document.getElementById("descripcion").innerHTML= "Un videojuego donde tenemos que salvar a nuestro amigo de una invasión alienígena. Hecho en 72 horas para Ludum Dare 60.";
+        document.getElementById("tecnologia").innerHTML = "Godot 4.6";
+        document.getElementById("compas").innerHTML = "Trabajo Individual";
+        document.getElementById("año").innerHTML = "2026";
+        document.getElementById("probar").innerHTML = "Abrir en otra pestaña";
+        document.getElementById("probar").onclick = function()
+        {
+          window.open('https://eric-ns.github.io/XENOCHRON/', '_blank');
+        };
+        document.getElementById("descargar").innerHTML = "Descargar (No disponible)";
+        document.getElementById("descargar").onclick = "";
+        video.src = "../assets/video_xenochron.webm";
+        video.poster = "../assets/xenochron.png";
+        break;
+        case 4:
+        document.getElementById('slide-4').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        document.getElementById("titulo").innerHTML = "MEPKART";
+        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
+        document.getElementById("descripcion").innerHTML= "Un juego de carreras que podemos controlar usando el mouse o el teclado.";
+        document.getElementById("tecnologia").innerHTML = "HTML - CSS - JavaScript";
+        document.getElementById("compas").innerHTML = "Santos Cepeda - Ignacio Sbuelz";
+        document.getElementById("año").innerHTML = "2026";
+        document.getElementById("probar").innerHTML = "Probar (No disponible)";
+        document.getElementById("probar").onclick = "";
+        document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
+        document.getElementById("descargar").onclick = "";
+        video.src = "../assets/video_mepkart.webm";
+        video.poster = "../assets/mepkart.png";
+        break;
+        case 5:
+        document.getElementById('slide-5').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
         document.getElementById("titulo").innerHTML = "PROYECTOS EN C#";
         document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
         document.getElementById("descripcion").innerHTML= "Hice varios proyectos con la consola de C#, pero decidí agrupar los dos mejores ya que por su cuenta no se destacan.";
@@ -349,8 +392,16 @@
         video.src = "../assets/video_consola.webm";
         video.poster = "../assets/consola.png";
         break;
-        case 4:
-        document.getElementById('slide-4').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        case 6:
+        if (prev_num == 1)
+        {
+          document.getElementById('slide-7').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});
+          document.getElementById('slide-6').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        }
+        else
+        {
+          document.getElementById('slide-6').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        } 
         document.getElementById("titulo").innerHTML = "PORTAFOLIO";
         document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
         document.getElementById("descripcion").innerHTML= "La página que está viendo. Un resumen de mis habilidades y proyectos.";
@@ -364,44 +415,18 @@
         video.src = "../assets/video_portafolio.webm";
         video.poster = "../assets/portafolio.png";
         break;
-        case 5:
-        if (prev_num == 1)
-        {
-          document.getElementById('slide-6').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});
-          document.getElementById('slide-5').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        }
-        else
-        {
-          document.getElementById('slide-5').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        } 
-        document.getElementById("titulo").innerHTML = "XENOCHRON";
-        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion").innerHTML= "Un videojuego donde tenemos que salvar a nuestro amigo de una invasión alienígena. Hecho en 72 horas para Ludum Dare 60.";
-        document.getElementById("tecnologia").innerHTML = "Godot 4.6";
-        document.getElementById("compas").innerHTML = "Trabajo Individual";
-        document.getElementById("año").innerHTML = "2026";
-        document.getElementById("probar").innerHTML = "Abrir en otra pestaña";
-        document.getElementById("probar").onclick = function()
-        {
-          window.open('https://eric-ns.github.io/XENOCHRON/', '_blank');
-        };
-        document.getElementById("descargar").innerHTML = "Descargar (No disponible)";
-        document.getElementById("descargar").onclick = "";
-        video.src = "../assets/video_xenochron.webm";
-        video.poster = "../assets/xenochron.png";
-        break;
     }
   }
 
   function cambiarInfo2(aux) //esta función cambia la info e imagen del slider2
   {
-    prev_num2 = num; //guardamos cuál es la diapositiva que está antes de cambiar la otra
+    prev_num2 = num2; //guardamos cuál es la diapositiva que está antes de cambiar la otra
     num2 += aux;
     if (num2 == 0) //para que no busque una diapositiva negativa
     {
-      num2 = 2;
+      num2 = 5;
     }
-    else if (num2 == 3) //para que no busque una diapositiva más grande que el limite
+    else if (num2 == 6) //para que no busque una diapositiva más grande que el limite
     {
       num2 = 1;
     }
@@ -409,56 +434,81 @@
     {
         case 1:
 
-      /* if (prev_num == 2)
+        if (prev_num2 == 5)
         {
-           document.getElementById('slide-3b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+           document.getElementById('slide-6b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
           setTimeout(() => 
           {
           document.getElementById('slide-1b').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});;
           }, 500);
         }
         else
-        {*/
+        {
           document.getElementById('slide-1b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-       // } 
+        } 
 
 
-        document.getElementById("titulo").innerHTML = "MI PORTAFOLIO";
+        document.getElementById("titulo").innerHTML = "KHAOS DOOM - SOUNDTRACK";
         document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion2").innerHTML= "Este sitio que está visitando actualmente. Lo guardé en esta sección porque sigo actualizandolo y mejorandolo. Actualmente estoy haciendo disponibles a los proyectos terminados desde esta misma página.";
-        document.getElementById("tecnologia2").innerHTML = "HTML - JavaScript - CSS";
+        document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para Khaos Doom. Incluye 4 canciones.";
+        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
         document.getElementById("compas2").innerHTML = "Trabajo Individual";
-        document.getElementById("año2").innerHTML = "2026";
-        document.getElementById("probar2").innerHTML = "Ya está en la página";
-        document.getElementById("probar2").onclick = "";
-        document.getElementById("descargar2").innerHTML = "Probar (No disponible)";
-        document.getElementById("descargar2").onclick = "";
-        video.src = "../assets/video_portafolio.webm";
-        video.poster = "../assets/portafolio.png";
+        document.getElementById("año2").innerHTML = "2025";
+        video2.src = "../assets/video_kdost.webm";
+        video2.poster = "../assets/kdost.png";
         break;
 
         case 2:
-       /* if (prev_num == 1)
-        {
-          document.getElementById('slide-3b').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});
-          document.getElementById('slide-2b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        }
-        else
-        {*/
-          document.getElementById('slide-2b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-       // } 
-        document.getElementById("titulo").innerHTML = "SUPERMECHS: BATTLEGROUNDS";
+        document.getElementById('slide-2b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        document.getElementById("titulo").innerHTML = "SHOOT N' DODGE - SOUNDTRACK";
         document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion2").innerHTML= 'Proyecto no oficial que busca reimaginar el videojuego "SuperMechs".';
-        document.getElementById("tecnologia2").innerHTML = "Godot Engine 4.7";
+        document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para Shoot N' Dodge. Incluye 4 canciones.";
+        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
         document.getElementById("compas2").innerHTML = "Trabajo Individual";
         document.getElementById("año2").innerHTML = "2026";
-        document.getElementById("probar2").innerHTML = "Probar (No disponible)";
-        document.getElementById("probar2").onclick = "";
-        document.getElementById("descargar2").innerHTML = "Descarga (No disponible)";
-        document.getElementById("descargar2").onclick = "";
-        video.src = "";
-        video.poster = "../assets/supermechs.png";
+        video2.src = "../assets/video_sndost";
+        video2.poster = "../assets/sndost.png";
+        break;
+        case 3:
+        document.getElementById('slide-3b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        document.getElementById("titulo").innerHTML = "XENOCHRON - SOUNDTRACK";
+        document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
+        document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para XENOCHRON. Incluye 1 canción.";
+        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+        document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        document.getElementById("año2").innerHTML = "2026";
+        video2.src = "../assets/video_xcost";
+        video2.poster = "../assets/xcost.png";
+        break;
+        case 4:
+        document.getElementById('slide-4b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        document.getElementById("titulo").innerHTML = "MEPKART - SOUNDTRACK";
+        document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
+        document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para MEPKart. Incluye 3 canciones.";
+        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+        document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        document.getElementById("año2").innerHTML = "2026";
+        video2.src = "../assets/video_mkost";
+        video2.poster = "../assets/mkost.png";
+        break;
+        case 5:
+        if (prev_num2 == 1)
+        {
+          document.getElementById('slide-6b').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});
+          document.getElementById('slide-5b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        }
+        else
+        {
+          document.getElementById('slide-5b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+        } 
+        document.getElementById("titulo").innerHTML = "OTRAS CANCIONES";
+        document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
+        document.getElementById("descripcion2").innerHTML= "Canciones que hice pero no use en ningún proyecto.";
+        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+        document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        document.getElementById("año2").innerHTML = "2025 - 2026";
+        video2.src = "../assets/video_otrosost";
+        video2.poster = "../assets/otrosost.png";
         break;
     }
   }
@@ -486,13 +536,16 @@
           document.getElementById("titulo").innerHTML = "SHOOT N' DODGE";
           break;
           case 3:
-          document.getElementById("titulo").innerHTML = "PROYECTOS EN C#";
+          document.getElementById("titulo").innerHTML = "XENOCHRON";
           break;
           case 4:
-          document.getElementById("titulo").innerHTML = 'PORTAFOLIO';
+          document.getElementById("titulo").innerHTML = 'MEPKART';
           break;
           case 5:
-          document.getElementById("titulo").innerHTML = 'XENOCHRON';
+          document.getElementById("titulo").innerHTML = 'PROYECTOS EN C#';
+          break;
+          case 6:
+          document.getElementById("titulo").innerHTML = 'PORTAFOLIO';
           break;
         }
       }
@@ -513,10 +566,19 @@
         switch (num2)
         {
           case 1:
-          document.getElementById("titulo").innerHTML = "MI PORTAFOLIO";
+          document.getElementById("titulo").innerHTML = "KHAOS DOOM - SOUNDTRACK";
           break;
           case 2:
-          document.getElementById("titulo").innerHTML = "SUPERMECHS: BATTLEGROUNDS";
+          document.getElementById("titulo").innerHTML = "SHOOT N' DODGE - SOUNDTRACK";
+          break;
+          case 3:
+          document.getElementById("titulo").innerHTML = "XENOCHRON - SOUNDTRACK";
+          break;
+          case 4:
+          document.getElementById("titulo").innerHTML = "MEPKART - SOUNDTRACK";
+          break;
+          case 5:
+          document.getElementById("titulo").innerHTML = "OTRAS CANCIONES";
           break;
         }
       }

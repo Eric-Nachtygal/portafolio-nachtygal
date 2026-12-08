@@ -54,6 +54,7 @@ dialog video
   display: flex;
   position: fixed;
   right: 50%;
+  transform: translateX(-50%);
   padding: 5px;
   margin: auto;
   font-size: 100%;
@@ -124,6 +125,10 @@ body,header,a,footer,form
     color: rgb(0, 0, 0);
 }
 
+#cerrarModal2
+{
+  top:8rem;
+}
 
 header
 {
