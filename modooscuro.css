@@ -30,12 +30,29 @@ html
     margin-right: 2%;
     transition: all 0.2s;
     border-bottom: 2px transparent;
+    position: relative;
+}
+
+.navsecundario a::after
+{
+    transition: all 0.4s ease;
+    content: "";          
+    position: absolute;
+    left: 0;              
+    bottom: -4px;         
+    width: 0;             
+    height: 2px;          
+    background-color: currentColor;
 }
 
 .navsecundario a:hover
 {
     color: white;
-    border-bottom: white 2px solid;
+}
+
+.navsecundario a:hover::after
+{
+    width: 100%;
 }
 
 .experiencia-seccion
@@ -141,7 +158,7 @@ body a:hover
 button:hover
 {
     font-size: 110%;
-    background-color: rgb(80, 80, 80);
+    color: rgb(80, 80, 80);
 }
 .logo img:hover
 {
@@ -270,7 +287,7 @@ p
     margin-right: 5%;
 }
 
-#cambiarcolor
+.cambiarcolor
 {
     background: none;
     border: none;
@@ -280,23 +297,67 @@ p
     left: 90%;
 }
 
-#cambiarcolor :hover
+.cambiarcolor :hover
 {
     font-size: 100%;
+    transform: rotate(180deg);
 }
 
-#cambiar_img
+.cambiar_img
 {
     min-height: 50px;
     max-height: 50px;
     transition: all 0.8s ease;
 }
 
-#cambiar_img:hover
+.cambiar_img:hover
 {
     transform: rotate(180deg);
     cursor: pointer;
+    background: none;
 }
+
+.cambiar_img img:hover
+{
+    background: transparent;
+}
+
+#idioma
+{
+    transition: all 0.8s ease;
+    background: none;
+    border: none;
+    color: #000;
+    font-size: 140%;
+    position: absolute;
+    top: -180%;
+    left: 86%;
+}
+
+#idioma:hover
+{
+    font-size: 140%;
+    cursor: pointer;
+    color: #595959;
+}
+
+#idioma::after
+{
+    transition: all 0.4s ease;
+    content: "";          
+    position: absolute;
+    left: 0;              
+    bottom: -4px;         
+    width: 0;             
+    height: 2px;          
+    background-color: currentColor;
+}
+
+#idioma:hover::after
+{
+    width: 100%;
+}
+
 
 nav
 {
@@ -422,80 +483,4 @@ nav
 #hobbies img
 {
     top: -75%
-}
-
-/*Para que sea responsive*/
-@media screen and (max-width: 767px)
-{
-    *
-    {
-        font-size: 90%;
-    }
-
-    #cambiar_img
-    {
-        min-height: 30px;
-        max-height: 30px;
-    }
-
-    #cambiarcolor
-    {
-        top: -200%;
-        left: 85%;
-    }
-
-    .nombre
-    {
-        padding-bottom: 30%;
-    }
-
-    .nombre h1
-    {
-        font-size: 300%;
-        font-family: "Fugaz One", "Lexend", Verdana, sans-serif;
-        padding-top: 10%;
-    }
-
-    article
-    {
-        font-size: 120%;
-        padding-left: 3%;
-        max-width: 80%;
-    }
-
-    .logosexp img
-    {
-        max-width: 55px;
-        transition: all 0.4s;
-        border: none #afc3d45b;
-        border-radius: 10px;
-    }
-
-    .logosexp img:hover
-    {
-        max-width: 55px;
-        border: #afc3d45b solid 1px;
-    }
-
-    .sobremi
-    {
-        min-width: 80%;
-        max-width: 80%;
-        height: 20vh;
-        margin-bottom: 4%;
-    }
-
-    #eric
-    {
-        right: 38%;
-    }
-
-    #nach
-    {
-        position: absolute;
-        top: 30%;
-        right: 10%;
-        text-shadow: rgba(255, 255, 255, 0.167) -10px 10px 5px;
-        transition: transform 0.4s ease;
-    }
 }

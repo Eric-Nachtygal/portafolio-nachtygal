@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,51 +16,58 @@
             <img src="../assets/logo.png" alt="Logo">
         </a>
         </div>
-        <nav>
+        <nav id="nav-es">
             <a href="../index.html">Inicio</a>
             <a href="index.html"><strong>Proyectos</strong></a>
             <a href="#" onclick="window.open('../cv.pdf','_blank')">Currículum</a>
-            <button id="cambiarcolor" onclick="cambiarEstilo()"><img id="cambiar_img" src="../assets/modoclaro.png" alt="Cambiar Estilo"></button>
-
+            <button class="cambiarcolor" onclick="cambiarEstilo()"><img class="cambiar_img" src="../assets/modoclaro.png" alt="Cambiar Estilo"></button>
+            <button id="idioma" onclick="cambiarIdioma()">ESP</button>
+        </nav>
+        <nav id="nav-en" style="display: none;">
+            <a href="../index.html">Home</a>
+            <a href="index.html"><strong>Projects</strong></a>
+            <a href="#" onclick="window.open('../cv_en.pdf','_blank')">Curriculum</a>
+            <button class="cambiarcolor" onclick="cambiarEstilo()"><img class="cambiar_img" src="../assets/modoclaro.png" alt="Cambiar Estilo"></button>
+            <button id="idioma" onclick="cambiarIdioma()">ENG</button>
         </nav>
 </header>
 <body>
   <div id="carga"></div> <!--Esto se muestra al principio de la página para que no se vea raro cómo cargan los estilos-->
-  <main>
+  <main id="es">
   <h1>Mis Proyectos Destacados</h1>
 
-  <button class="cambiarslider seleccionado" id="proyectos1" onclick="cambiarslider(1)">Software</button>
-  <button class="cambiarslider" id="proyectos2" onclick="cambiarslider(2)">Música</button>
+  <button class="cambiarslider proyectos1 seleccionado" onclick="cambiarslider(1)">Software</button>
+  <button class="cambiarslider proyectos2" onclick="cambiarslider(2)">Música</button>
 
-  <div class="slider" id="carrusel1"> <!--El slider es un contenedor, y las imagenes estan del tamaño del contenedor para que no se vea las otras imagenes-->
+  <div class="slider carrusel1"> <!--El slider es un contenedor, y las imagenes estan del tamaño del contenedor para que no se vea las otras imagenes-->
   
 
 
-  <div class="slides" id="slider">
-    <div id="slide-1">
+  <div class="slides slider1">
+    <div class="slide-1">
       <img src="../assets/khaosdoom.png" alt="Khaos Doom"> 
     </div>
-    <div id="slide-2">
+    <div class="slide-2">
       <img src="../assets/shootndodge.png" alt="Shoot N' Dodge"> 
     </div>
 
-    <div id="slide-3">
+    <div class="slide-3">
       <img src="../assets/xenochron.png" alt="XENOCHRON">
     </div>
 
-    <div id="slide-4">
+    <div class="slide-4">
       <img src="../assets/mepkart.png" alt="MEPKart">
     </div>
 
-    <div id="slide-5">
+    <div class="slide-5">
       <img src="../assets/consola.png" alt="Proyectos en C#">    
     </div>
   
-    <div id="slide-6">
+    <div class="slide-6">
       <img src="../assets/portafolio.png" alt="Esta Página">
     </div>
 
-    <div id="slide-7">
+    <div class="slide-7">
       <img src="../assets/khaosdoom.png" alt="Khaos Doom">
     </div>
 
@@ -68,56 +75,134 @@
   <br>
 
   <!--Estas son las flechitas que llaman a una función para ir cambiando el slide y la info-->
-  <a href="#" onclick="cambiarInfo(-1)" rel="noreferrer noopener"><img id="flecha-izq" src="../assets/slider-izquierda-oscuro.png" alt="←"></a>
-  <a href="#" onclick="cambiarInfo(1)" rel="noreferrer noopener"><img id="flecha-der" src="../assets/slider-derecha-oscuro.png" alt="→"></a>
+  <a href="#" onclick="cambiarInfo(-1)" rel="noreferrer noopener"><img class="flecha-izq" src="../assets/slider-izquierda-oscuro.png" alt="←"></a>
+  <a href="#" onclick="cambiarInfo(1)" rel="noreferrer noopener"><img class="flecha-der" src="../assets/slider-derecha-oscuro.png" alt="→"></a>
 
   </div>
 
-<div class="slider invisible" id="carrusel2">
-  <div class="slides" id="slider2">
-  <div id="slide-1b">
+<div class="slider invisible carrusel2">
+  <div class="slides slider2">
+  <div class="slide-1b">
       <img src="../assets/kdost.png" alt="Soundtrack de Khaos Doom">
     </div>
-    <div id="slide-2b">
+    <div class="slide-2b">
       <img src="../assets/sndost.png" alt="Soundtrack de Shoot N' Dodge">
     </div>
-    <div id="slide-3b">
+    <div class="slide-3b">
       <img src="../assets/xcost.png" alt="Soundtrack de XENOCHRON">
     </div>
-    <div id="slide-4b">
+    <div class="slide-4b">
       <img src="../assets/mkost.png" alt="Soundtrack de MEPKart">
     </div>
-    <div id="slide-5b">
+    <div class="slide-5b">
       <img src="../assets/otrosost.png" alt="Otras Canciones">
     </div>
-    <div id="slide-6b">
+    <div class="slide-6b">
       <img src="../assets/kdost.png" alt="Soundtrack de Khaos Doom">
     </div>
     </div>
     <br>
 
   <!--Estas son las flechitas que llaman a una función para ir cambiando el slide y la info-->
-  <a href="#" onclick="cambiarInfo2(-1)" rel="noreferrer noopener"><img id="flecha-izq2" src="../assets/slider-izquierda-oscuro.png" alt="←"></a>
-  <a href="#" onclick="cambiarInfo2(1)" rel="noreferrer noopener"><img id="flecha-der2" src="../assets/slider-derecha-oscuro.png" alt="→"></a>
+  <a href="#" onclick="cambiarInfo2(-1)" rel="noreferrer noopener"><img class="flecha-izq" src="../assets/slider-izquierda-oscuro.png" alt="←"></a>
+  <a href="#" onclick="cambiarInfo2(1)" rel="noreferrer noopener"><img class="flecha-der" src="../assets/slider-derecha-oscuro.png" alt="→"></a>
 </div>
+  </main>
 
-  <dialog id="modal"> <!--Con el modal pasa lo mismo que con el título-->
+   <main id="en" style="display: none">
+  <h1>My Featured Projects</h1>
+
+  <button class="cambiarslider proyectos1 seleccionado" onclick="cambiarslider(1)">Software</button>
+  <button class="cambiarslider proyectos2" onclick="cambiarslider(2)">Music</button>
+
+  <div class="slider carrusel1"> <!--El slider es un contenedor, y las imagenes estan del tamaño del contenedor para que no se vea las otras imagenes-->
+  
+
+
+  <div class="slides slider1">
+    <div class="slide-1">
+      <img src="../assets/khaosdoom.png" alt="Khaos Doom"> 
+    </div>
+    <div class="slide-2">
+      <img src="../assets/shootndodge.png" alt="Shoot N' Dodge"> 
+    </div>
+
+    <div class="slide-3">
+      <img src="../assets/xenochron.png" alt="XENOCHRON">
+    </div>
+
+    <div class="slide-4">
+      <img src="../assets/mepkart.png" alt="MEPKart">
+    </div>
+
+    <div class="slide-5">
+      <img src="../assets/consola.png" alt="Proyectos en C#">    
+    </div>
+  
+    <div class="slide-6">
+      <img src="../assets/portafolio.png" alt="Esta Página">
+    </div>
+
+    <div class="slide-7">
+      <img src="../assets/khaosdoom.png" alt="Khaos Doom">
+    </div>
+
+  </div>
+  <br>
+
+  <!--Estas son las flechitas que llaman a una función para ir cambiando el slide y la info-->
+  <a href="#" onclick="cambiarInfo(-1)" rel="noreferrer noopener"><img class="flecha-izq" src="../assets/slider-izquierda-oscuro.png" alt="←"></a>
+  <a href="#" onclick="cambiarInfo(1)" rel="noreferrer noopener"><img class="flecha-der" src="../assets/slider-derecha-oscuro.png" alt="→"></a>
+
+  </div>
+
+<div class="slider invisible carrusel2">
+  <div class="slides slider2">
+  <div class="slide-1b">
+      <img src="../assets/kdost.png" alt="Soundtrack de Khaos Doom">
+    </div>
+    <div class="slide-2b">
+      <img src="../assets/sndost.png" alt="Soundtrack de Shoot N' Dodge">
+    </div>
+    <div class="slide-3b">
+      <img src="../assets/xcost.png" alt="Soundtrack de XENOCHRON">
+    </div>
+    <div class="slide-4b">
+      <img src="../assets/mkost.png" alt="Soundtrack de MEPKart">
+    </div>
+    <div class="slide-5b">
+      <img src="../assets/otrosost.png" alt="Otras Canciones">
+    </div>
+    <div class="slide-6b">
+      <img src="../assets/kdost.png" alt="Soundtrack de Khaos Doom">
+    </div>
+    </div>
+    <br>
+
+  <!--Estas son las flechitas que llaman a una función para ir cambiando el slide y la info-->
+  <a href="#" onclick="cambiarInfo2(-1)" rel="noreferrer noopener"><img class="flecha-izq" src="../assets/slider-izquierda-oscuro.png" alt="←"></a>
+  <a href="#" onclick="cambiarInfo2(1)" rel="noreferrer noopener"><img class="flecha-der" src="../assets/slider-derecha-oscuro.png" alt="→"></a>
+</div>
+  </main>
+
+
+ <dialog id="modal"> <!--Con el modal pasa lo mismo que con el título-->
     <h1 id="modaltitulo" class="modaltitulo">KHAOS DOOM</h1>
     <video controls src="../assets/video_khaosdoom.webm" id="video" poster="../assets/khaosdoom.png"></video>
     <div class="textomodal">
-    <h3>Descripción:</h3>
+    <h3 id="titdesc_1">Descripción:</h3>
       <div id="descripcion">Se trata de una página web que nos da acceso a un juego, y da la opción de iniciar sesión para guardar partidas. Nuestro objetivo es derrotar enemigos y llegar al final del nivel.</div>
     
-    <h3>Tecnologías Usadas:</h3>
+    <h3 id="tittec_1">Tecnologías Usadas:</h3>
       <div id="tecnologia">HTML - CSS - PHP - JavaScript</div>
 
-      <h3>Compañeros de Trabajo:</h3>
+      <h3 id="titcompas_1">Compañeros de Trabajo:</h3>
         <div id="compas">Rocco Bruno - Mateo Cachazo - Jazmín Sánchez</div>
 
-      <h3>Año de creación:</h3>
+      <h3 id="titaño_1">Año de creación:</h3>
         <div id="año">2025</div>
 
-      <h3>Probar Proyecto:</h3>
+      <h3 id="titprobar_1">Probar Proyecto:</h3>
       <button onclick="window.open('paginas-proyectos/khaosdoom/khaos_doom.html', '_blank');" id="probar" class="probar">Abrir en otra pestaña</button>
       <button onclick="" id="descargar" class="probar">Descarga no disponible</button>
     </div>
@@ -127,80 +212,129 @@
 
   <dialog id="modal2" class="modaltitulo"> <!--Con el modal pasa lo mismo que con el título-->
     <h1 id="modaltitulo2">KHAOS DOOM - SOUNDTRACK</h1>
-    <video controls src="../assets/video_kdost.webm" id="video2" poster="../assets/kdost.png"></video>
+    <div id="player"></div>
     <div class="textomodal">
-    <h3>Descripción:</h3>
+    <h3 id="titdesc_2">Descripción:</h3>
       <div id="descripcion2">El Soundtrack que compuse para Khaos Doom. Incluye 4 canciones.</div>
     
-    <h3>Herramientas Usadas:</h3>
+    <h3 id="tittec_2">Herramientas Usadas:</h3>
       <div id="tecnologia2">FL Studio - Instrumentos Virtuales</div>
 
-      <h3>Compañeros de Trabajo:</h3>
+      <h3 id="titcompas_2">Compañeros de Trabajo:</h3>
         <div id="compas2">Trabajo Individual</div>
 
-      <h3>Año de creación:</h3>
+      <h3 id="titaño_2">Año de creación:</h3>
         <div id="año2">2025</div>
     </div>
     <button id="cerrarModal2" class="cerrarModal">Cerrar</button>
   </dialog>
-  </main>
-
-  <h2 id="titulo">KHAOS DOOM</h2> <!--El título está con el titulo de la primer imagen, pero después con js se va cambiando para cada una-->
-
-
-
+    <h2 id="titulo">KHAOS DOOM</h2> <!--El título está con el titulo de la primer imagen, pero después con js se va cambiando para cada una-->
 
 
     <footer>
-        Eric E. Nachtygal, 2026, Todos los Derechos Reservados ®.
+        Eric E. Nachtygal, 2026.
     </footer>
 </body>
 </html>
 <script>
-    const estilos = document.getElementById("estilos");
-    const cambiar_img = document.getElementById("cambiar_img");
-    const flecha_izq = document.getElementById("flecha-izq");
-    const flecha_izq2 = document.getElementById("flecha-izq2");
-    const flecha_der = document.getElementById("flecha-der");
-    const flecha_der2 = document.getElementById("flecha-der2");
-    let estiloactual = localStorage.getItem('estilo') ?? 0; //0 = oscuro, 1 = claro
-    const carga = document.getElementById("carga");
-    //carga el estilo carga, y después decide cual estilo tiene que cargar
-    setTimeout(() =>
-    {
-        if (estiloactual == 1)
-        {
-            estilos.href = "modoclaro.css";
-            cambiar_img.src = "../assets/modooscuro.png";
-            flecha_izq.src = "../assets/slider-izquierda-claro.png";
-            flecha_izq2.src = "../assets/slider-izquierda-claro.png";
-            flecha_der.src = "../assets/slider-derecha-claro.png";
-            flecha_der2.src = "../assets/slider-derecha-claro.png";
-            estiloactual = 1;
-        }
-        else
-        {
-            estilos.href = "modooscuro.css";
-            cambiar_img.src = "../assets/modoclaro.png";
-            flecha_izq.src = "../assets/slider-izquierda-oscuro.png";
-            flecha_izq2.src = "../assets/slider-izquierda-oscuro.png";
-            flecha_der.src = "../assets/slider-derecha-oscuro.png";
-            flecha_der2.src = "../assets/slider-derecha-oscuro.png";
-            estiloactual = 0;
-        }
-    }, 1);
-    
-    //espera un par de segundos a que se acomoden a los elementos antes de que se muestren
-    estilos.addEventListener("load", ()=>
-    {
-        setTimeout(() => {
-             carga.style.opacity = "0";
-            carga.style.zIndex = "-100";   
-        }, 350);
-        
-    });
+  const estilos = document.getElementById("estilos");
+  const cambiar_img = document.querySelectorAll(".cambiar_img");
+  const flecha_izq = document.querySelectorAll(".flecha-izq");
+  const flecha_der = document.querySelectorAll(".flecha-der");
+  let estiloactual = localStorage.getItem('estilo') ?? 0; //0 = oscuro, 1 = claro
+  let idioma = localStorage.getItem('idioma') ?? "es";
+  let slider_actual = 1;
+  const titulos1esp = ["KHAOS DOOM", "SHOOT N' DODGE", "XENOCHRON", "MEPKART", "PROYECTOS EN C#", "PORTAFOLIO"];
+  const titulos2esp = ["KHAOS DOOM - SOUNDTRACK", "SHOOT N' DODGE - SOUNDTRACK", "XENOCHRON - SOUNDTRACK", "MEPKART - SOUNDTRACK", "OTRAS CANCIONES"];
+  const titulos1eng = ["KHAOS DOOM", "SHOOT N' DODGE", "XENOCHRON", "MEPKART", "C# PROYECTS", "PORTFOLIO"];
+  const titulos2eng = ["KHAOS DOOM - SOUNDTRACK", "SHOOT N' DODGE - SOUNDTRACK", "XENOCHRON - SOUNDTRACK", "MEPKART - SOUNDTRACK", "OTHER SONGS"];
   let num = 1;
   let num2 = 1;
+  if (idioma == "en")
+  {
+    idioma = "es";
+    cambiarIdioma();
+  }
+  else
+    {
+        document.getElementById("es").style = "display: block";
+        document.getElementById("nav-es").style = "display: block";
+        document.getElementById("en").style = "display: none";
+        document.getElementById("nav-en").style = "display: none";
+    }
+  const carga = document.getElementById("carga");
+  //carga el estilo carga, y después decide cual estilo tiene que cargar
+  setTimeout(() =>
+  {
+      if (estiloactual == 1)
+      {
+          estilos.href = "modoclaro.css";
+          cambiar_img.forEach(img => img.src = "../assets/modooscuro.png");
+          flecha_izq.forEach(img => img.src = "../assets/slider-izquierda-claro.png");
+          flecha_der.forEach(img => img.src = "../assets/slider-derecha-claro.png");
+      }
+      else
+      {
+          estilos.href = "modooscuro.css";
+          cambiar_img.forEach(img => img.src = "../assets/modoclaro.png");
+          flecha_izq.forEach(img => img.src = "../assets/slider-izquierda-oscuro.png");
+          flecha_der.forEach(img => img.src = "../assets/slider-derecha-oscuro.png");
+      }
+  }, 1);
+  
+  //espera un par de segundos a que se acomoden a los elementos antes de que se muestren
+  estilos.addEventListener("load", ()=>
+  {
+      setTimeout(() => {
+            carga.style.opacity = "0";
+          carga.style.zIndex = "-100";   
+      }, 350);
+      
+  });
+
+  var tag = document.createElement('script');
+  tag.src = "https://www.youtube.com/iframe_api";
+  var firstScriptTag = document.getElementsByTagName('script')[0];
+  firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+  var player;
+  let playerReady = false;
+  let pendingVideoId = null;
+  function onYouTubeIframeAPIReady() {
+    player = new YT.Player('player', {
+      height: '390',
+      width: '640',
+      videoId: 'awh7wNGNk0c',
+      playerVars: {
+        'playsinline': 1
+      },
+      events: {
+        'onReady': onPlayerReady,
+        'onStateChange': onPlayerStateChange,
+        onReady: () =>
+        {
+          playerReady = true;
+          if (pendingVideoId) {
+          player.cueVideoById(pendingVideoId);
+          pendingVideoId = null;
+        }
+        }
+      }
+    });
+  }
+  function onPlayerReady(event) {
+        event.target.playVideo();
+  }
+  var done = false;
+  function onPlayerStateChange(event) {
+    if (event.data == YT.PlayerState.PLAYING && !done) {
+      setTimeout(stopVideo, 6000);
+      done = true;
+    }
+  }
+  function stopVideo() {
+    player.stopVideo();
+  }
+
   let prev_num = 1;
   let prev_num2 = 1;
   const modal = document.getElementById("modal");
@@ -210,27 +344,21 @@
   const cerrar = document.getElementById("cerrarModal");
   const cerrar2 = document.getElementById("cerrarModal2");
   const video = document.getElementById("video");
-  const video2 = document.getElementById("video2");
   const carrusel1 = document.getElementById("carrusel1");
   const carrusel2 = document.getElementById("carrusel2");
+  
   //para cuando se abre el modal, hace una animación cambiando la clase del modal
-  abrir.addEventListener("click", () => 
+  document.querySelectorAll(".slider1").forEach(slider => slider.addEventListener("click", () => 
   {
     modal.showModal();
-  requestAnimationFrame(() => 
-  {
-    modal.classList.add('abrirmodal');
-  });
-  } );
+    requestAnimationFrame(() => modal.classList.add('abrirmodal'));
+  }));
 
-  abrir2.addEventListener("click", () => 
+  document.querySelectorAll(".slider2").forEach(slider => slider.addEventListener("click", () =>
   {
     modal2.showModal();
-  requestAnimationFrame(() => 
-  {
-    modal2.classList.add('abrirmodal');
-  });
-  } );
+    requestAnimationFrame(() => modal2.classList.add('abrirmodal'));
+  }));
 
   cerrar.addEventListener("click", () => {
     modal.classList.remove('abrirmodal');
@@ -244,7 +372,7 @@
 
   cerrar2.addEventListener("click", () => {
     modal2.classList.remove('abrirmodal');
-    video.pause();
+    stopVideo();
     setTimeout(() => 
     {
     modal2.close();
@@ -252,33 +380,230 @@
     
   });
 
+  function moverSlide(clase, comportamiento = 'smooth') //por defecto es smooth a menos que lo llame algo asi: moverslide(slide67,'auto')
+  {
+    document.querySelectorAll("." + clase).forEach(slide => slide.scrollIntoView({behavior: comportamiento, inline: 'start', block: 'nearest'}));
+  }
 
+  function sincronizarSliders() //para los sliders en el otro idioma
+  {
+    [[".slider1", num], [".slider2", num2]].forEach(([selector, n]) =>
+      document.querySelectorAll(selector).forEach(s => s.scrollTo({left: s.children[n - 1].offsetLeft - s.children[0].offsetLeft, behavior: 'instant'})));
+  }
 
   function cambiarEstilo() //esta función es para cuando se hace click en el botón de cambiar estilo
   {
     if (estiloactual == 0)
     {
-      estilos.href = "modoclaro.css";
-      cambiar_img.src = "../assets/modooscuro.png";
-      flecha_izq.src = "../assets/slider-izquierda-claro.png";
-      flecha_izq2.src = "../assets/slider-izquierda-claro.png";
-      flecha_der.src = "../assets/slider-derecha-claro.png";
-      flecha_der2.src = "../assets/slider-derecha-claro.png";
-      estiloactual = 1;
-    }
-    else
-    {
-      estilos.href = "modooscuro.css";
-      cambiar_img.src = "../assets/modoclaro.png";
-      flecha_izq.src = "../assets/slider-izquierda-oscuro.png";
-      flecha_izq2.src = "../assets/slider-izquierda-oscuro.png";
-      flecha_der.src = "../assets/slider-derecha-oscuro.png";
-      flecha_der2.src = "../assets/slider-derecha-oscuro.png";
-      estiloactual = 0;
-    }
+           estilos.href = "modoclaro.css";
+          cambiar_img.forEach(img => img.src = "../assets/modooscuro.png");
+          flecha_izq.forEach(img => img.src = "../assets/slider-izquierda-claro.png");
+          flecha_der.forEach(img => img.src = "../assets/slider-derecha-claro.png");
+          estiloactual = 1;
+      }
+      else
+      {
+          estilos.href = "modooscuro.css";
+          cambiar_img.forEach(img => img.src = "../assets/modoclaro.png");
+          flecha_izq.forEach(img => img.src = "../assets/slider-izquierda-oscuro.png");
+          flecha_der.forEach(img => img.src = "../assets/slider-derecha-oscuro.png");
+          estiloactual = 0;
+      }
     localStorage.setItem('estilo', estiloactual);
   }
+ 
+  function cambiarIdioma()
+    {
+        if (idioma == "es")
+        {
+            document.getElementById("es").style = "display: none";
+            document.getElementById("nav-es").style = "display: none";
+            document.getElementById("en").style = "display: block";
+            document.getElementById("nav-en").style = "display: block";
+            idioma = "en";
+        }
+        else
+        {
+            document.getElementById("es").style = "display: block";
+            document.getElementById("nav-es").style = "display: block";
+            document.getElementById("en").style = "display: none";
+            document.getElementById("nav-en").style = "display: none";
+            idioma = "es";
+        }
+        localStorage.setItem('idioma',idioma);
+        const software = slider_actual == 1;
+        if (idioma == "es")
+        {
+          document.getElementById("titulo").innerHTML = software ? titulos1esp[num - 1] : titulos2esp[num2 - 1];
+          switch (num)
+          {
+              case 1:
+              document.getElementById("descripcion").innerHTML= "Se trata de una página web que nos da acceso a un juego, y da la opción de iniciar sesión para guardar partidas. Nuestro objetivo es derrotar enemigos y llegar al final del nivel.";
+              document.getElementById("probar").innerHTML = "Abrir en otra pestaña";
+              document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
+              break;
+              case 2:
+              document.getElementById("descripcion").innerHTML= "Es un videojuego para Android, donde nuestro objetivo es sobrevivir la mayor cantidad de salas posibles, peleando contra enemigos y jefes, y obteniendo mejoras que ayudan al jugador.";
+              document.getElementById("compas").innerHTML = "Trabajo Individual";
+              document.getElementById("probar").innerHTML = "Probar (No disponible)";
+              document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
+              break;
+              case 3:
+              document.getElementById("descripcion").innerHTML= "Un videojuego donde tenemos que salvar a nuestro amigo de una invasión alienígena. Hecho en 72 horas para Ludum Dare 60.";
+              document.getElementById("compas").innerHTML = "Trabajo Individual";
+              document.getElementById("probar").innerHTML = "Abrir en otra pestaña";
+              document.getElementById("descargar").innerHTML = "Descargar (No disponible)";
+              break;
+              case 4:
+              document.getElementById("descripcion").innerHTML= "Un juego de carreras que podemos controlar usando el mouse o el teclado.";
+              document.getElementById("probar").innerHTML = "Probar (No disponible)";
+              document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
+              break;
+              case 5:
+              document.getElementById("descripcion").innerHTML= "Hice varios proyectos con la consola de C#, pero decidí agrupar los dos mejores ya que por su cuenta no se destacan.";
+              document.getElementById("tecnologia").innerHTML = "Consola de C#";
+              document.getElementById("probar").innerHTML = "Probar (No disponible)";
+              document.getElementById("descargar").innerHTML = "Descargar (solo Windows)";
+              break;
+              case 6:
+              document.getElementById("descripcion").innerHTML= "La página que está viendo. Un resumen de mis habilidades y proyectos.";
+              document.getElementById("compas").innerHTML = "Trabajo Individual";
+              document.getElementById("probar").innerHTML = "Ya está en la página";
+              document.getElementById("descargar").innerHTML = "Descargar (No disponible)";
+              break;
+          }
+          
+          switch (num2)
+          {
+            case 1:
+            document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para Khaos Doom. Incluye 4 canciones.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+            document.getElementById("compas2").innerHTML = "Trabajo Individual";
+            break;
+
+            case 2:
+            document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para Shoot N' Dodge. Incluye 5 canciones.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+            document.getElementById("compas2").innerHTML = "Trabajo Individual";
+            break;
+            case 3:
+            document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para XENOCHRON. Incluye 1 canción.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+            document.getElementById("compas2").innerHTML = "Trabajo Individual";
+            break;
+            case 4:
+            document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para MEPKart. Incluye 4 canciones.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+            document.getElementById("compas2").innerHTML = "Trabajo Individual";
+            break;
+            case 5:
+            document.getElementById("descripcion2").innerHTML= "Canciones que hice pero no use en ningún proyecto. Estas son algunas que tienen una versión completada.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+            document.getElementById("compas2").innerHTML = "Trabajo Individual";
+            break;
+          }
+          
+          document.getElementById("titdesc_1").innerHTML = "Descripción:";
+          document.getElementById("tittec_1").innerHTML = "Tecnologías usadas:";
+          document.getElementById("titcompas_1").innerHTML = "Compañeros de Trabajo:";
+          document.getElementById("titaño_1").innerHTML = "Año de Creación:";
+          document.getElementById("titprobar_1").innerHTML = "Probar Proyecto:";
+          document.getElementById("cerrarModal").innerHTML = "Cerrar";
+
+          document.getElementById("titdesc_2").innerHTML = "Descripción:";
+          document.getElementById("tittec_2").innerHTML = "Tecnologías usadas:";
+          document.getElementById("titcompas_2").innerHTML = "Compañeros de Trabajo:";
+          document.getElementById("titaño_2").innerHTML = "Año de Creación:";
+          document.getElementById("cerrarModal2").innerHTML = "Cerrar";
+        }
+        else
+        {
+          document.getElementById("titulo").innerHTML = software ? titulos1eng[num - 1] : titulos2eng[num2 - 1];
+          switch (num)
+          {
+              case 1:
+              document.getElementById("descripcion").innerHTML= "It's a webpage for a videogame, and it lets the user login to save their progress. The objective is to defeat enemies and reach the end of the level.";
+              document.getElementById("probar").innerHTML = "Open in a new window";
+              document.getElementById("descargar").innerHTML = "Donwload (Not available)";
+              break;
+              case 2:
+              document.getElementById("descripcion").innerHTML= "It's an Android videogame, where the objective is to survive as many waves as possible, fighting enemies and bosses, and getting upgrades along the way.";
+              document.getElementById("compas").innerHTML = "Solo Project";
+              document.getElementById("probar").innerHTML = "Try Project (Not available)";
+              document.getElementById("descargar").innerHTML = "Download (Not available)";
+              break;
+              case 3:
+              document.getElementById("descripcion").innerHTML= "A videogame where we must save our friend from an alien invasion. Made in 72 hours Ludum Dare 60.";
+              document.getElementById("compas").innerHTML = "Solo Project";
+              document.getElementById("probar").innerHTML = "Open in a new window";
+              document.getElementById("descargar").innerHTML = "Download (Not available)";
+              break;
+              case 4:
+              document.getElementById("descripcion").innerHTML= "A racing game we can control using mouse or keyboard.";
+              document.getElementById("probar").innerHTML = "Try Project (Not available)";
+              document.getElementById("descargar").innerHTML = "Download (Not available)";
+              break;
+              case 5:
+              document.getElementById("descripcion").innerHTML= "I made many programs with C#'s .NET console, but i decided to group the best two projects since they don't stand out on their own.";
+              document.getElementById("tecnologia").innerHTML = "C# Windows Console";
+              document.getElementById("probar").innerHTML = "Try Project (Not available)";
+              document.getElementById("descargar").innerHTML = "Download (Windows Only)";
+              break;
+              case 6:
+              document.getElementById("descripcion").innerHTML= "The webpage you're seeing right now. A summary of my habilities and past projects.";
+              document.getElementById("compas").innerHTML = "Solo Project";
+              document.getElementById("probar").innerHTML = "Already on the page";
+              document.getElementById("descargar").innerHTML = "Download (Not available)";
+              break;
+          }
+       
+          switch (num2)
+          {
+            case 1:
+            document.getElementById("descripcion2").innerHTML= "The Soundtrack I composed for Khaos Doom. It includes 4 songs.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+            break;
+
+            case 2:
+            document.getElementById("descripcion2").innerHTML= "The Soundtrack I composed for Shoot N' Dodge. It includes 5 songs.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+            break;
+            case 3:
+            document.getElementById("descripcion2").innerHTML= "The Soundtrack I composed for XENOCHRON. It includes 1 song.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+            break;
+            case 4:
+            document.getElementById("descripcion2").innerHTML= "The Soundtrack I composed for MEPKart. It includes 4 songs.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+            break;
+            case 5:
+            document.getElementById("descripcion2").innerHTML= "Songs I've made but haven't used in any project. This are some of the ones I completed.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+            break;
+          }
   
+          document.getElementById("titdesc_1").innerHTML = "Description:";
+          document.getElementById("tittec_1").innerHTML = "Tools Used:";
+          document.getElementById("titcompas_1").innerHTML = "Coworkers:";
+          document.getElementById("titaño_1").innerHTML = "Year:";
+          document.getElementById("titprobar_1").innerHTML = "Try Project:";
+          document.getElementById("cerrarModal").innerHTML = "Close";
+
+          document.getElementById("titdesc_2").innerHTML = "Description:";
+          document.getElementById("tittec_2").innerHTML = "Tools Used:";
+          document.getElementById("titcompas_2").innerHTML = "Coworkers:";
+          document.getElementById("titaño_2").innerHTML = "Year:";
+          document.getElementById("cerrarModal2").innerHTML = "Close";
+        }
+        sincronizarSliders();
+        
+    }
+
   function cambiarInfo(aux) //esta función cambia la info e imagen del slider1
   {
     prev_num = num; //guardamos cuál es la diapositiva que está antes de cambiar la otra
@@ -291,97 +616,147 @@
     {
       num = 1;
     }
+
+    if (idioma == 'es')
+    {
+      document.getElementById("titulo").innerHTML = titulos1esp[num - 1];
+    }
+    else
+    {
+      document.getElementById("titulo").innerHTML = titulos1eng[num - 1];
+    }
+    document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
+
     switch (num)
     {
         case 1:
         if (prev_num == 6)
         {
-          document.getElementById('slide-7').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+          moverSlide("slide-7");
           setTimeout(() => 
           {
-          document.getElementById('slide-1').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});;
+          moverSlide("slide-1","auto");
           }, 500);
         
         }
         else
         {
-          document.getElementById('slide-1').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        }   
-        document.getElementById("titulo").innerHTML = "KHAOS DOOM";
-        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion").innerHTML= "Se trata de una página web que nos da acceso a un juego, y da la opción de iniciar sesión para guardar partidas. Nuestro objetivo es derrotar enemigos y llegar al final del nivel.";
+          moverSlide("slide-1");
+        }
+        if (idioma == 'es')
+        {
+          document.getElementById("descripcion").innerHTML= "Se trata de una página web que nos da acceso a un juego, y da la opción de iniciar sesión para guardar partidas. Nuestro objetivo es derrotar enemigos y llegar al final del nivel.";
+          document.getElementById("probar").innerHTML = "Abrir en otra pestaña";
+          document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
+        }
+        else
+        {
+          document.getElementById("descripcion").innerHTML= "It's a webpage for a videogame, and it lets the user login to save their progress. The objective is to defeat enemies and reach the end of the level.";
+          document.getElementById("probar").innerHTML = "Open in a new window";
+          document.getElementById("descargar").innerHTML = "Download (Not available)";
+        }
+        
         document.getElementById("tecnologia").innerHTML = "HTML - CSS - PHP - JavaScript";
         document.getElementById("compas").innerHTML = "Rocco Bruno - Mateo Cachazo - Jazmín Sánchez";
         document.getElementById("año").innerHTML = "2025";
-        document.getElementById("probar").innerHTML = "Abrir en otra pestaña";
         document.getElementById("probar").onclick = function()
         {
           window.open('paginas-proyectos/khaosdoom/khaos_doom.html', '_blank');
         };
-        document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
         document.getElementById("descargar").onclick = "";
         video.src = "../assets/video_khaosdoom.webm";
         video.poster = "../assets/khaosdoom.png";
         break;
         case 2:
-        document.getElementById('slide-2').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        document.getElementById("titulo").innerHTML = "SHOOT N' DODGE";
-        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion").innerHTML= "Es un videojuego para Android, donde nuestro objetivo es sobrevivir la mayor cantidad de salas posibles, peleando contra enemigos y jefes, y obteniendo mejoras que ayudan al jugador.";
+        moverSlide("slide-2");
+        if (idioma == "es")
+        {
+            document.getElementById("descripcion").innerHTML= "Es un videojuego para Android, donde nuestro objetivo es sobrevivir la mayor cantidad de salas posibles, peleando contra enemigos y jefes, y obteniendo mejoras que ayudan al jugador.";
+            document.getElementById("compas").innerHTML = "Trabajo Individual";
+            document.getElementById("probar").innerHTML = "Probar (No disponible)";
+            document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
+        }
+        else
+        {
+            document.getElementById("descripcion").innerHTML= "It's an Android videogame, where the objective is to survive as many waves as possible, fighting enemies and bosses, and getting upgrades along the way.";
+            document.getElementById("compas").innerHTML = "Solo Project";
+            document.getElementById("probar").innerHTML = "Try Project (Not available)";
+            document.getElementById("descargar").innerHTML = "Download (Not available)";
+        }
         document.getElementById("tecnologia").innerHTML = "Godot Engine 4.5 - Android Studio";
-        document.getElementById("compas").innerHTML = "Trabajo Individual";
         document.getElementById("año").innerHTML = "2026";
-        document.getElementById("probar").innerHTML = "Probar (No disponible)";
         document.getElementById("probar").onclick = "";
-        document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
         document.getElementById("descargar").onclick = "";
         video.src = "../assets/video_shootndodge.webm";
         video.poster = "../assets/shootndodge.png";
         break;
         case 3:
-        document.getElementById('slide-3').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        document.getElementById("titulo").innerHTML = "XENOCHRON";
-        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion").innerHTML= "Un videojuego donde tenemos que salvar a nuestro amigo de una invasión alienígena. Hecho en 72 horas para Ludum Dare 60.";
+        moverSlide("slide-3");
+        if (idioma == "es")
+        {
+            document.getElementById("descripcion").innerHTML= "Un videojuego donde tenemos que salvar a nuestro amigo de una invasión alienígena. Hecho en 72 horas para Ludum Dare 60.";
+            document.getElementById("compas").innerHTML = "Trabajo Individual";
+            document.getElementById("probar").innerHTML = "Abrir en otra pestaña";
+            document.getElementById("descargar").innerHTML = "Descargar (No disponible)";
+        }
+        else
+        {
+            document.getElementById("descripcion").innerHTML= "A videogame where we must save our friend from an alien invasion. Made in 72 hours Ludum Dare 60.";
+            document.getElementById("compas").innerHTML = "Solo Project";
+            document.getElementById("probar").innerHTML = "Open in a new window";
+            document.getElementById("descargar").innerHTML = "Download (Not available)";
+        }
         document.getElementById("tecnologia").innerHTML = "Godot 4.6";
-        document.getElementById("compas").innerHTML = "Trabajo Individual";
         document.getElementById("año").innerHTML = "2026";
-        document.getElementById("probar").innerHTML = "Abrir en otra pestaña";
         document.getElementById("probar").onclick = function()
         {
           window.open('https://eric-ns.github.io/XENOCHRON/', '_blank');
         };
-        document.getElementById("descargar").innerHTML = "Descargar (No disponible)";
         document.getElementById("descargar").onclick = "";
         video.src = "../assets/video_xenochron.webm";
         video.poster = "../assets/xenochron.png";
         break;
         case 4:
-        document.getElementById('slide-4').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        document.getElementById("titulo").innerHTML = "MEPKART";
-        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion").innerHTML= "Un juego de carreras que podemos controlar usando el mouse o el teclado.";
+        moverSlide("slide-4");
+        if (idioma == "es")
+        {
+            document.getElementById("descripcion").innerHTML= "Un juego de carreras que podemos controlar usando el mouse o el teclado.";
+            document.getElementById("probar").innerHTML = "Probar (No disponible)";
+            document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
+        }
+        else
+        {
+            document.getElementById("descripcion").innerHTML= "A racing game we can control using mouse or keyboard.";
+            document.getElementById("probar").innerHTML = "Try Project (Not available)";
+            document.getElementById("descargar").innerHTML = "Download (Not available)";
+        }
         document.getElementById("tecnologia").innerHTML = "HTML - CSS - JavaScript";
         document.getElementById("compas").innerHTML = "Santos Cepeda - Ignacio Sbuelz";
         document.getElementById("año").innerHTML = "2026";
-        document.getElementById("probar").innerHTML = "Probar (No disponible)";
         document.getElementById("probar").onclick = "";
-        document.getElementById("descargar").innerHTML = "Descarga (No disponible)";
         document.getElementById("descargar").onclick = "";
         video.src = "../assets/video_mepkart.webm";
         video.poster = "../assets/mepkart.png";
         break;
         case 5:
-        document.getElementById('slide-5').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        document.getElementById("titulo").innerHTML = "PROYECTOS EN C#";
-        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion").innerHTML= "Hice varios proyectos con la consola de C#, pero decidí agrupar los dos mejores ya que por su cuenta no se destacan.";
-        document.getElementById("tecnologia").innerHTML = "Consola de C#";
+        moverSlide("slide-5");
+        if (idioma == "es")
+        {
+            document.getElementById("descripcion").innerHTML= "Hice varios proyectos con la consola de C#, pero decidí agrupar los dos mejores ya que por su cuenta no se destacan.";
+            document.getElementById("tecnologia").innerHTML = "Consola de C#";
+            document.getElementById("probar").innerHTML = "Probar (No disponible)";
+            document.getElementById("descargar").innerHTML = "Descargar (solo Windows)";
+        }
+        else
+        {
+            document.getElementById("descripcion").innerHTML= "I made many programs with C#'s .NET console, but i decided to group the best two projects since they don't stand out on their own.";
+            document.getElementById("tecnologia").innerHTML = "C# Windows Console";
+            document.getElementById("probar").innerHTML = "Try Project (Not available)";
+            document.getElementById("descargar").innerHTML = "Download (Windows Only)";
+        }
         document.getElementById("compas").innerHTML = "Milena Carranza - Fabrizio Fernández - Juan Testa";
         document.getElementById("año").innerHTML = "2024";
-        document.getElementById("probar").innerHTML = "Probar (No disponible)";
         document.getElementById("probar").onclick = "";
-        document.getElementById("descargar").innerHTML = "Descargar (solo Windows)";
         document.getElementById("descargar").onclick = function()
         {
           const archivo = document.createElement("a");
@@ -395,27 +770,36 @@
         case 6:
         if (prev_num == 1)
         {
-          document.getElementById('slide-7').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});
-          document.getElementById('slide-6').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+           moverSlide("slide-7", 'auto');
+           moverSlide("slide-6");
         }
         else
         {
-          document.getElementById('slide-6').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        } 
-        document.getElementById("titulo").innerHTML = "PORTAFOLIO";
-        document.getElementById("modaltitulo").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion").innerHTML= "La página que está viendo. Un resumen de mis habilidades y proyectos.";
+           moverSlide("slide-6");
+        }
+        if (idioma == "es")
+        {
+            document.getElementById("descripcion").innerHTML= "La página que está viendo. Un resumen de mis habilidades y proyectos.";
+            document.getElementById("compas").innerHTML = "Trabajo Individual";
+            document.getElementById("probar").innerHTML = "Ya está en la página";
+            document.getElementById("descargar").innerHTML = "Descargar (No disponible)";
+        }
+        else
+        {
+            document.getElementById("descripcion").innerHTML= "The webpage you're seeing right now. A summary of my habilities and past projects.";
+            document.getElementById("compas").innerHTML = "Solo Project";
+            document.getElementById("probar").innerHTML = "Already on the page";
+            document.getElementById("descargar").innerHTML = "Download (Not available)";
+        }
         document.getElementById("tecnologia").innerHTML = "HTML - CSS - JavaScript";
-        document.getElementById("compas").innerHTML = "Trabajo Individual";
         document.getElementById("año").innerHTML = "2026";
-        document.getElementById("probar").innerHTML = "Ya está en la página";
         document.getElementById("probar").onclick = "";
-        document.getElementById("descargar").innerHTML = "Descargar (No disponible)";
         document.getElementById("descargar").onclick = "";
         video.src = "../assets/video_portafolio.webm";
         video.poster = "../assets/portafolio.png";
         break;
     }
+  
   }
 
   function cambiarInfo2(aux) //esta función cambia la info e imagen del slider2
@@ -430,158 +814,181 @@
     {
       num2 = 1;
     }
+    
+    if (idioma == 'es')
+    {
+      document.getElementById("titulo").innerHTML = titulos2esp[num2 - 1];
+    }
+    else
+    {
+      document.getElementById("titulo").innerHTML = titulos2eng[num2 - 1];
+    }
+    document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
+
     switch (num2)
     {
         case 1:
 
         if (prev_num2 == 5)
         {
-           document.getElementById('slide-6b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+          moverSlide("slide-6b");
           setTimeout(() => 
           {
-          document.getElementById('slide-1b').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});;
+          moverSlide("slide-1b", "auto");
           }, 500);
         }
         else
         {
-          document.getElementById('slide-1b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        } 
-
-
-        document.getElementById("titulo").innerHTML = "KHAOS DOOM - SOUNDTRACK";
-        document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para Khaos Doom. Incluye 4 canciones.";
-        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
-        document.getElementById("compas2").innerHTML = "Trabajo Individual";
+          moverSlide("slide-1b");
+        }
+        if (idioma == "es")
+        {
+          document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para Khaos Doom. Incluye 4 canciones.";
+          document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+          document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        }
+        else
+        {
+          document.getElementById("descripcion2").innerHTML= "The Soundtrack I composed for Khaos Doom. It includes 4 songs.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+        }
         document.getElementById("año2").innerHTML = "2025";
-        video2.src = "../assets/video_kdost.webm";
-        video2.poster = "../assets/kdost.png";
+        if (playerReady)
+        {
+          player.cueVideoById("awh7wNGNk0c");
+        }
+        else 
+        {
+          pendingVideoId = "awh7wNGNk0c";
+        }
         break;
 
         case 2:
-        document.getElementById('slide-2b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        document.getElementById("titulo").innerHTML = "SHOOT N' DODGE - SOUNDTRACK";
-        document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para Shoot N' Dodge. Incluye 4 canciones.";
-        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
-        document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        moverSlide("slide-2b");
+        if (idioma == "es")
+        {
+            document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para Shoot N' Dodge. Incluye 5 canciones.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+            document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        }
+        else
+        {
+          document.getElementById("descripcion2").innerHTML= "The Soundtrack I composed for Shoot N' Dodge. It includes 5 songs.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+        }
         document.getElementById("año2").innerHTML = "2026";
-        video2.src = "../assets/video_sndost";
-        video2.poster = "../assets/sndost.png";
+        if (playerReady)
+        {
+          player.cueVideoById("HahTpHmw33M");
+        }
+        else 
+        {
+          pendingVideoId = "HahTpHmw33M";
+        }
         break;
         case 3:
-        document.getElementById('slide-3b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        document.getElementById("titulo").innerHTML = "XENOCHRON - SOUNDTRACK";
-        document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para XENOCHRON. Incluye 1 canción.";
-        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
-        document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        moverSlide("slide-3b");
+        if (idioma == "es")
+        {
+          document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para XENOCHRON. Incluye 1 canción.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+            document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        }
+        else
+        {
+            document.getElementById("descripcion2").innerHTML= "The Soundtrack I composed for XENOCHRON. It includes 1 song.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+        }
         document.getElementById("año2").innerHTML = "2026";
-        video2.src = "../assets/video_xcost";
-        video2.poster = "../assets/xcost.png";
+        if (playerReady)
+        {
+          player.cueVideoById("FY1SZSYR59g");
+        }
+        else 
+        {
+          pendingVideoId = "FY1SZSYR59g";
+        }
         break;
         case 4:
-        document.getElementById('slide-4b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        document.getElementById("titulo").innerHTML = "MEPKART - SOUNDTRACK";
-        document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para MEPKart. Incluye 3 canciones.";
-        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
-        document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        moverSlide("slide-4b");
+        if (idioma == "es")
+        {
+          document.getElementById("descripcion2").innerHTML= "El Soundtrack que compuse para MEPKart. Incluye 4 canciones.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+            document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        }
+        else
+        {
+          document.getElementById("descripcion2").innerHTML= "The Soundtrack I composed for MEPKart. It includes 4 songs.";
+            document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+            document.getElementById("compas2").innerHTML = "Solo Project";
+        }
         document.getElementById("año2").innerHTML = "2026";
-        video2.src = "../assets/video_mkost";
-        video2.poster = "../assets/mkost.png";
+        if (playerReady)
+        {
+          player.cueVideoById("uE0FlKRHswQ");
+        }
+        else 
+        {
+          pendingVideoId = "uE0FlKRHswQ";
+        }
         break;
         case 5:
         if (prev_num2 == 1)
         {
-          document.getElementById('slide-6b').scrollIntoView({behavior: 'auto',inline: 'start',block: 'nearest'});
-          document.getElementById('slide-5b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
+          moverSlide("slide-6b", "auto");
+          moverSlide("slide-5b");
         }
         else
         {
-          document.getElementById('slide-5b').scrollIntoView({behavior: 'smooth',inline: 'start',block: 'nearest'});
-        } 
-        document.getElementById("titulo").innerHTML = "OTRAS CANCIONES";
-        document.getElementById("modaltitulo2").innerHTML = document.getElementById("titulo").innerHTML;
-        document.getElementById("descripcion2").innerHTML= "Canciones que hice pero no use en ningún proyecto.";
-        document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
-        document.getElementById("compas2").innerHTML = "Trabajo Individual";
+          moverSlide("slide-5b");
+        }
+        if (idioma == "es")
+        {
+          document.getElementById("descripcion2").innerHTML= "Canciones que hice pero no use en ningún proyecto. Estas son algunas que tienen una versión completada.";
+          document.getElementById("tecnologia2").innerHTML = "FL Studio - Instrumentos Virtuales";
+          document.getElementById("compas2").innerHTML = "Trabajo Individual";
+        }
+        else
+        {
+          document.getElementById("descripcion2").innerHTML= "Songs I've made but haven't used in any project. This are some of the ones I completed.";
+          document.getElementById("tecnologia2").innerHTML = "FL Studio - Virtual Instruments";
+          document.getElementById("compas2").innerHTML = "Solo Project";
+        }
         document.getElementById("año2").innerHTML = "2025 - 2026";
-        video2.src = "../assets/video_otrosost";
-        video2.poster = "../assets/otrosost.png";
         break;
     }
   }
 
   function cambiarslider(aux) //esta funcion cambia que slider se ve
   {
-    if (aux == 1)
+    const software = aux == 1; //si aux es igual a 1 entonces software es true
+    const alternar = (selector, clase, activar) => document.querySelectorAll(selector).forEach(el => el.classList.toggle(clase, activar)); //crea una mini funcion que cambia el estilos de los botones esos
+
+    alternar(".proyectos1", "seleccionado", software);
+    alternar(".proyectos2", "seleccionado", !software);
+    alternar(".carrusel1", "invisible", !software);
+    alternar(".carrusel2", "invisible", software);
+
+    if (software)
     {
-      document.getElementById("proyectos1").classList.add("seleccionado");
-      document.getElementById("proyectos2").classList.remove("seleccionado");
-      if (carrusel1.classList.contains('invisible'))
-      {
-        carrusel1.classList.remove('invisible');
-        if (!carrusel2.classList.contains('invisible'))
-        {
-          carrusel2.classList.add('invisible');
-        }
-        
-        switch (num)
-        {
-          case 1:
-          document.getElementById("titulo").innerHTML = "KHAOS DOOM";
-          break;
-          case 2:
-          document.getElementById("titulo").innerHTML = "SHOOT N' DODGE";
-          break;
-          case 3:
-          document.getElementById("titulo").innerHTML = "XENOCHRON";
-          break;
-          case 4:
-          document.getElementById("titulo").innerHTML = 'MEPKART';
-          break;
-          case 5:
-          document.getElementById("titulo").innerHTML = 'PROYECTOS EN C#';
-          break;
-          case 6:
-          document.getElementById("titulo").innerHTML = 'PORTAFOLIO';
-          break;
-        }
-      }
-      
+      slider_actual = 1;
     }
     else
     {
-      document.getElementById("proyectos2").classList.add("seleccionado");
-      document.getElementById("proyectos1").classList.remove("seleccionado");
-      if (carrusel2.classList.contains('invisible'))
-      {
-        carrusel2.classList.remove('invisible');
-        if (!carrusel1.classList.contains('invisible'))
-        {
-          carrusel1.classList.add('invisible');
-        }
-        
-        switch (num2)
-        {
-          case 1:
-          document.getElementById("titulo").innerHTML = "KHAOS DOOM - SOUNDTRACK";
-          break;
-          case 2:
-          document.getElementById("titulo").innerHTML = "SHOOT N' DODGE - SOUNDTRACK";
-          break;
-          case 3:
-          document.getElementById("titulo").innerHTML = "XENOCHRON - SOUNDTRACK";
-          break;
-          case 4:
-          document.getElementById("titulo").innerHTML = "MEPKART - SOUNDTRACK";
-          break;
-          case 5:
-          document.getElementById("titulo").innerHTML = "OTRAS CANCIONES";
-          break;
-        }
-      }
+      slider_actual = 2;
+    }
+    
+    if (idioma == "es")
+    {
+      document.getElementById("titulo").innerHTML = software ? titulos1esp[num - 1] : titulos2esp[num2 - 1];
+    }
+    else
+    {
+      document.getElementById("titulo").innerHTML = software ? titulos1eng[num - 1] : titulos2eng[num2 - 1];
     }
   }
 </script>

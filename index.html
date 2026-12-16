@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,16 +16,24 @@
             <img src="assets/logo.png" alt="Logo">
         </a>
         </div>
-        <nav>
+        <nav id="nav-es">
             <a href="index.html"><strong>Inicio</strong></a>
             <a href="proyectos/index.html">Proyectos</a>
-            <a href="#" onclick="window.open('../cv.pdf','_blank')">Currículum</a>
-            <button id="cambiarcolor" onclick="cambiarEstilo()"><img id="cambiar_img" src="assets/modoclaro.png" alt="Cambiar Estilo"></button>
-
+            <a href="#" onclick="window.open('cv.pdf','_blank')">Currículum</a>
+            <button class="cambiarcolor" onclick="cambiarEstilo()"><img class="cambiar_img" src="assets/modoclaro.png" alt="Cambiar Estilo"></button>
+            <button id="idioma" onclick="cambiarIdioma()">ESP</button>
+        </nav>
+        <nav id="nav-en" style="display: none;">
+            <a href="index.html"><strong>Home</strong></a>
+            <a href="proyectos/index.html">Projects</a>
+            <a href="#" onclick="window.open('cv_en.pdf','_blank')">Curriculum</a>
+            <button class="cambiarcolor" onclick="cambiarEstilo()"><img class="cambiar_img" src="assets/modoclaro.png" alt="Cambiar Estilo"></button>
+            <button id="idioma" onclick="cambiarIdioma()">ENG</button>
         </nav>
 </header>
 <body align = center>
     <div id="carga"></div> <!--Esto se muestra al principio de la página para que no se vea raro cómo cargan los estilos-->
+    <div id="es">
     <nav class="navsecundario">
         <a href="#bienvenida">Inicio</a>
         <a href="#experiencia">Mi Experiencia</a>
@@ -38,7 +46,7 @@
         <h1 id="nach">NACHTYGAL</h1>
         </div>
         <div class="titulos"><h1>Bienvenidos</h1></div>
-        <p id="bienvenidoss">Hola, mi nombre es Eric Nachtygal, y este sitio es mi portafolio. Esta página es un resumen breve sobre mis capacidades, y un poco de información sobre mí. Puede contactarme a través de la página de <a href="contacto/index.html">Contacto</a>, y observar mis proyectos anteriores en la página <a href="proyectos/index.html">Proyectos.</a></p>
+        <p id="bienvenidoss">Hola, mi nombre es Eric Nachtygal, y este sitio es mi portafolio. Esta página es un resumen breve sobre mis capacidades, y un poco de información sobre mí. Puede observar mis proyectos anteriores en la página <a href="proyectos/index.html">Proyectos.</a></p>
     </section>
     <section loading="lazy" id="experiencia">
         <div class="titulos" ><h1>Mi Experiencia en Desarrollo de Software</h1></div>
@@ -117,11 +125,107 @@
         </p>
         </div>
     </section>
-
-    <footer>
-        Eric E. Nachtygal, 2026, Todos los Derechos Reservados ®.
-    </footer>
     </main>
+    </div>
+    
+    <div id="en" style="display: none;">
+    <nav class="navsecundario">
+        <a href="#bienvenida">Welcome</a>
+        <a href="#experience">My Experience</a>
+        <a href="#aboutme">About Me</a>
+    </nav>
+    <main>
+    <section loading="lazy">
+        <div class="nombre">
+        <h1 id="eric">ERIC ESTEBAN</h1>
+        <h1 id="nach">NACHTYGAL</h1>
+        </div>
+        <div class="titulos"><h1>Welcome</h1></div>
+        <p id="bienvenidoss">Hi, my name is Eric Nachtygal, and this website is my portfolio. This page is a brief summary of my habilities, and a bit of information about me. You can see my past projects in the <a href="proyectos/index.html">Projects</a> page.</p>
+    </section>
+    <section loading="lazy" id="experience">
+        <div class="titulos" ><h1>My Experience in Software Development</h1></div>
+        <div class="experiencia-seccion">
+        <article>
+            <h2>Web Development</h2>
+            <div class="parrafoimagen">
+            <p>Currently I'm studying to become a full-stack developer; I have experience in multiple projects where I've used HTML, CSS, PHP and JavaScript.</p>
+                <div class="logosexp">
+                <a href="https://es.wikipedia.org/wiki/HTML5" target="_blank"><img src="assets/logo-html.png" alt="HTML5 Logo"></a>
+                </div>
+            </div>
+            <ul>
+                <li>Featured Projects: Khaos Doom - This Page</li>
+            </ul>
+        </article>
+        <article>
+            <h2>Windows's Console Programs Development</h2>
+            <div class="parrafoimagen">
+            <p>I studied for a whole year how to make programs that run on Windows's Console using C#; in my featured projects I've wrote thousands of lines of code.</p>
+                <div class="logosexp">
+                <a href="https://es.wikipedia.org/wiki/Aplicaci%C3%B3n_de_consola" target="_blank"><img src="assets/Logo_C_sharp.png" alt="C# Logo" ></a>
+                </div>
+            </div>
+            <ul>
+                <li>Featured Projects: DevQuiz - Explorador de Sombras</li>
+            </ul>
+        </article>
+        <article>
+            <h2>VideoGame Development</h2>
+            <div class="parrafoimagen">
+            <p>I've made multiple games in different development enviroments, such as engines like Godot, Construct, and event without any game engines, using JavaScript.</p>
+                <div class="logosexp">
+                <a href="https://es.wikipedia.org/wiki/Desarrollo_de_videojuegos" target="_blank"><img src="assets/logo-joystick.png" alt="Videogames Logo"></a>
+                </div>
+            </div>
+            <ul>
+                <li>Featured Projects: Khaos Doom - Shoot N' Dodge</li>
+            </ul>
+        </article>
+        </div>
+    </section>
+    <section loading ="lazy" id="aboutme">
+        <div class="titulos"><h1>About Me</h1></div>
+        <div class="sobremi" id="quiensoy"> <!--A cada div le ponemos la clase sobremi para que tenga el estilo del contenedor y de que se muestre el texto, y el id indica su posición-->
+        <h1>WHO I AM</h1>
+        <img src="assets/mi cara.jpeg" alt="mi cara">
+        
+        <p>
+            My full name is Eric Esteban Nachtygal, i'm from Argentina, currently I'm 18 years old and I'm studying programming in the <a href="https://www.latecnicalf.com.ar/" target="_blank">Instituto Técnico La Falda</a>.
+        </p>
+        <p>
+            I'm a Christian, and I try to do my best for God.
+        </p>
+        </div>
+        <div class="sobremi" id="hobbies">
+        <h1>MY HOBBIES</h1>
+        <img src="assets/guitarra.jpg" alt="guitarra">
+        
+        <p>
+            Inside my hobbies, there's music, drawing, programming, videogames and writing.
+        </p>
+        <p>
+            Among those, my favorite hobbie is music (which is why I've made myself the music used in some of my projects).
+        </p>
+        </div>
+        <div class="sobremi" id="estudios">
+        <h1>MY EDUCATION</h1>
+        <img src="assets/estudios.jpg" alt="estudios">
+        
+        <p>
+            I'm studying programming in <a href="https://www.latecnicalf.com.ar/" target="_blank">Instituto Técnico La Falda</a>, where i'll receive a Full-Stack developer title (which means, specialized in Front-End, Back-End, and Databases).
+        </p>
+        <p>
+            In a few years, i would like to study <a href="https://famaf.unc.edu.ar/academica/grado/licenciatura-en-ciencias-de-la-computaci%C3%B3n/" target="_blank">"Licenciatura en Ciencias de la Computación"</a> at Universidad Nacional de Córdoba.
+        </p>
+        </div>
+    </section>
+    </main>
+    </div>
+    <footer>
+        Eric E. Nachtygal, 2026.
+    </footer>
+    
 
     
 
@@ -130,8 +234,23 @@
 
 <script>
     const estilos = document.getElementById("estilos");
-    const cambiar_img = document.getElementById("cambiar_img");
+    const cambiar_img = document.querySelectorAll(".cambiar_img");
     let estiloactual = localStorage.getItem('estilo') ?? 0; //0 = oscuro, 1 = claro
+    let idioma = localStorage.getItem('idioma') ?? "es";
+    if (idioma == "en")
+    {
+        document.getElementById("es").style = "display: none";
+        document.getElementById("nav-es").style = "display: none";
+        document.getElementById("en").style = "display: block";
+        document.getElementById("nav-en").style = "display: block";
+    }
+    else
+    {
+        document.getElementById("es").style = "display: block";
+        document.getElementById("nav-es").style = "display: block";
+        document.getElementById("en").style = "display: none";
+        document.getElementById("nav-en").style = "display: none";
+    }
     const carga = document.getElementById("carga");
     //carga el estilo carga, y después decide cual estilo tiene que cargar
     setTimeout(() =>
@@ -139,13 +258,13 @@
         if (estiloactual == 1)
         {
             estilos.href = "modoclaro.css";
-            cambiar_img.src = "assets/modooscuro.png";
+            cambiar_img.forEach(img => img.src = "assets/modooscuro.png");
             estiloactual = 1;
         }
         else
         {
             estilos.href = "modooscuro.css";
-            cambiar_img.src = "assets/modoclaro.png";
+            cambiar_img.forEach(img => img.src = "assets/modoclaro.png");
             estiloactual = 0;
         }
     }, 1);
@@ -165,16 +284,37 @@
         if (estiloactual == 0)
         {
             estilos.href = "modoclaro.css";
-            cambiar_img.src = "assets/modooscuro.png";
+            cambiar_img.forEach(img => img.src = "assets/modooscuro.png");
             estiloactual = 1;
         }
         else
         {
             estilos.href = "modooscuro.css";
-            cambiar_img.src = "assets/modoclaro.png";
+            cambiar_img.forEach(img => img.src = "assets/modoclaro.png");
             estiloactual = 0;
         }
         localStorage.setItem('estilo', estiloactual);
         //console.log(localStorage.getItem('estilo'));
+    }
+
+    function cambiarIdioma()
+    {
+        if (idioma == "es")
+        {
+            document.getElementById("es").style = "display: none";
+            document.getElementById("nav-es").style = "display: none";
+            document.getElementById("en").style = "display: block";
+            document.getElementById("nav-en").style = "display: block";
+            idioma = "en";
+        }
+        else
+        {
+            document.getElementById("es").style = "display: block";
+            document.getElementById("nav-es").style = "display: block";
+            document.getElementById("en").style = "display: none";
+            document.getElementById("nav-en").style = "display: none";
+            idioma = "es";
+        }
+        localStorage.setItem('idioma',idioma);
     }
 </script>

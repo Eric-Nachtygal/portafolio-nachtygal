@@ -24,7 +24,7 @@ dialog.abrirmodal /*Esto es la animación del modal*/
   transform: scale(1);
 }
 
-dialog video
+dialog video, #player
 {
   float: left;
   border: white 2px solid;
@@ -115,6 +115,43 @@ body,header,a,footer,form
     color: rgb(238, 255, 254);
 }
 
+#idioma
+{
+    transition: all 0.8s ease;
+    background: none;
+    border: none;
+    color: #000;
+    font-size: 140%;
+    position: absolute;
+    top: -180%;
+    left: 86%;
+    padding: 0;
+    margin: 0;
+}
+
+#idioma:hover
+{
+    font-size: 140%;
+    cursor: pointer;
+    color: #595959;
+}
+
+#idioma::after
+{
+    transition: all 0.4s ease;
+    content: "";          
+    position: absolute;
+    left: 0;              
+    bottom: -4px;         
+    width: 0;             
+    height: 2px;          
+    background-color: currentColor;
+}
+
+#idioma:hover::after
+{
+    width: 100%;
+}
 
 header
 {
@@ -340,7 +377,7 @@ button
   font-family: "Fugaz One", "Lexend", Verdana, sans-serif;
 }
 
-#cambiarcolor
+.cambiarcolor
 {
     background: none;
     border: none;
@@ -352,19 +389,19 @@ button
     margin: 0;
 }
 
-#cambiarcolor :hover
+.cambiarcolor :hover
 {
     font-size: 100%;
 }
 
-#cambiar_img
+.cambiar_img
 {
     min-height: 50px;
     max-height: 50px;
     transition: all 0.8s ease;
 }
 
-#cambiar_img:hover
+.cambiar_img:hover
 {
     transform: rotate(180deg);
     cursor: pointer;
@@ -397,100 +434,4 @@ nav
 #modal2 .textomodal
 {
   margin-top: 4rem;
-}
-
-/*Para que sea responsive*/
-@media screen and (max-width: 767px) 
-{
-  *
-  {
-    font-size: 90%;
-  }
-
-  dialog
-  {
-    min-height: 95%;
-    max-height: 95%;
-    min-width: 88%;
-    max-width: 88%;
-    margin: 0;
-    margin-left: 1%;
-    margin-top: 0%;
-    font-size: 90%;
-    text-align: center;
-    position: fixed;
-  }
-
-  dialog video
-  {
-    display: block;
-    border: white 2px solid;
-    border-radius: 30px;
-    margin-top: 3%;
-    width: 80vw;
-    height: 22vh;
-    margin-bottom: 4%;
-  }
-
-  .textomodal
-  {
-    padding-left: 3%;
-    text-align: center;
-
-  }
-
-  
-
-  .cerrarModal
-  {
-    max-width: 25%;
-    max-height: 1%;
-    display: flex;
-    right: 50%;
-    transform: translateX(-50%);
-    position: fixed;
-    margin: auto;
-    margin-top: 6%;
-  }
-
-  #cambiar_img
-    {
-        min-height: 30px;
-        max-height: 30px;
-    }
-
-    #cambiarcolor
-    {
-        top: -200%;
-        left: 85%;
-    }
-
-  .slider 
-  {
-    width: 80vw;
-    align-content: center;
-    margin: auto;
-    margin-bottom: 3%;
-    transition: all 0.4s;
-    padding-top: 2%;
-  }
-
-  .slides > div 
-  {
-    width: 80vw;
-    height: 50vh;
-    margin-right: 50px;
-    transform-origin: center center;
-    transform: scale(1);
-  } 
-
-  .slider > a:first-of-type 
-  {
-    left: -10vw;
-  }
-
-  .slider > a:last-of-type 
-  {
-    right: -10vw;
-  }
 }
