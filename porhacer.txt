@@ -1,7 +1,6 @@
 - Mejorar imagenes del index
-- Hacer version web de Shoot N Dodge (no creo que sea posible se corrompieron todos los archivos)
-- Agregar hipervinculos de proyectos ya completados
 - Hacerla responsive (aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa)
+- Video otras canciones (grabar cancion real)
 
 HECHO:
 - Cambiar página proyectos (separar secciones, agregar proyectos en proceso)
@@ -11,4 +10,5 @@ HECHO:
 - Agregar CV
 - agregar mepkart
 - Cambiar proyectos de completados y en proceso a software y musica
- Proyectos: Software (Khaos Doom, Shoot N Dodge, Proyectos en C#, Xenochron, Portafolio) y musica (ost de kd, ost de snd, xenochron, otros)
+- Proyectos: Software (Khaos Doom, Shoot N Dodge, Proyectos en C#, Xenochron, Portafolio) y musica (ost de kd, ost de snd, xenochron, otros)
+- Ingles

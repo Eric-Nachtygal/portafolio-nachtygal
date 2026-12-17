@@ -3,13 +3,13 @@
     font-family: "Lexend", Verdana, sans-serif;
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
 }
 
 html
 {
     scroll-behavior: smooth; /*Para que los hipervínculos del nav secundario tengan transición*/
 }
-
 
 .navsecundario
 {
@@ -26,6 +26,7 @@ html
 .navsecundario a
 {
     color: white;
+    display: inline-block;
     margin-left: 2%;
     margin-right: 2%;
     transition: all 0.2s;
@@ -36,12 +37,12 @@ html
 .navsecundario a::after
 {
     transition: all 0.4s ease;
-    content: "";          
+    content: "";
     position: absolute;
-    left: 0;              
-    bottom: -4px;         
-    width: 0;             
-    height: 2px;          
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
     background-color: currentColor;
 }
 
@@ -61,7 +62,6 @@ html
     display: block;
     flex-wrap: wrap;
 }
-
 
 .parrafoimagen
 {
@@ -98,15 +98,15 @@ html
 .logosexp img
 {
     max-width: 75px;
-    transition: all 0.4s;
-    border: none #afc3d45b;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+    border: 1px solid transparent;
     border-radius: 10px;
 }
 
 .logosexp img:hover
 {
-    max-width: 80px;
-    border: #afc3d45b solid 1px;
+    transform: scale(1.03);
+    border-color: #afc3d45b;
 }
 
 body
@@ -115,7 +115,9 @@ body
     padding: 0;
     background-color: #00000e;
     overflow-x: hidden; /*Esto es porque sino aparece la barra de scroll horizontal y queda fiero*/
+    overflow-wrap: break-word;
 }
+
 body,header,a,footer,form
 {
     text-align: center;
@@ -124,7 +126,7 @@ body,header,a,footer,form
 
 header
 {
-    background-color: #afc3d4;  
+    background-color: #afc3d4;
     margin-top: 0%;
     top: 0;
     width: 100%;
@@ -132,14 +134,17 @@ header
     border-bottom-right-radius: 20px;
     padding-bottom: 1rem;
 }
+
 footer, aside
 {
     margin-top: 0%;
     margin-bottom: 2%;
 }
+
 header a
 {
     color: black;
+    display: inline-block;
     text-decoration: none;
     font-size: 120%;
     margin-left: 1%;
@@ -151,41 +156,46 @@ header a:hover
 {
     color: rgb(130, 130, 130);
 }
+
 body a:hover
 {
-  color: rgb(130, 130, 130);
+    color: rgb(130, 130, 130);
 }
+
+button
+{
+    transition: all 0.25s ease;
+}
+
 button:hover
 {
-    font-size: 110%;
+    font-size: 104%;
     color: rgb(80, 80, 80);
-}
-.logo img:hover
-{
-    width: 8%;
 }
 
 .logo img
 {
-    width: 7%;
+    width: 6rem;
     transition: all 0.4s ease;
 }
 
-
+.logo img:hover
+{
+    width: 6.8rem;
+}
 
 ul li
 {
-  text-align: left;
-  margin-left: 2%;
-  list-style-type:circle;
+    text-align: left;
+    margin-left: 2%;
+    list-style-type: circle;
 }
-
 
 .titulos
 {
-  font-size: 150%;
-  padding-top: 10%;
-  padding-bottom: 3%;
+    font-size: 150%;
+    padding-top: 10%;
+    padding-bottom: 3%;
 }
 
 h2
@@ -196,8 +206,8 @@ h2
 
 section
 {
-  font-size: 120%;
-  padding-bottom: 10%;
+    font-size: 120%;
+    padding-bottom: 10%;
 }
 
 a
@@ -207,26 +217,30 @@ a
     font-size: 100%;
     transition: all 0.4s;
     margin: 0;
-
 }
 
 .nombre
 {
     position: relative;
     padding-bottom: 40%;
-    transition: all 0.6s ease;
+    transition: transform 0.3s ease;
 }
 
 .nombre h1
 {
-    font-size: 700%;
+    font-size: min(700%, 9vw);
     font-family: "Fugaz One", "Lexend", Verdana, sans-serif;
     padding-top: 10%;
 }
 
+#eric, #nach
+{
+    white-space: nowrap;
+}
+
 .nombre:hover
 {
-    transform: scale(1.1);
+    transform: scale(1.03);
 }
 
 .nombre:hover #eric
@@ -245,7 +259,7 @@ a
     top: 0%;
     right: 30%;
     text-shadow: rgba(255, 255, 255, 0.167) 10px 10px 5px;
-    transition: transform 0.4s ease;
+    transition: transform 0.3s ease;
 }
 
 #nach
@@ -254,25 +268,25 @@ a
     top: 30%;
     right: 7%;
     text-shadow: rgba(255, 255, 255, 0.167) -10px 10px 5px;
-    transition: transform 0.4s ease;
+    transition: transform 0.3s ease;
 }
 
 article
 {
-    transition: all 0.4s ease;
-     transform: scale(1);
-     padding-left: 3%;
+    transition: all 0.25s ease;
+    transform: scale(1);
+    padding-left: 3%;
 }
 
 article:hover
 {
-    padding-left: 6%;
-    transform: scale(1.02);
+    padding-left: 4%;
+    transform: scale(1.008);
 }
 
 article:hover ul li
 {
-    list-style-type:disc;
+    list-style-type: disc;
 }
 
 p
@@ -344,12 +358,12 @@ p
 #idioma::after
 {
     transition: all 0.4s ease;
-    content: "";          
+    content: "";
     position: absolute;
-    left: 0;              
-    bottom: -4px;         
-    width: 0;             
-    height: 2px;          
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
     background-color: currentColor;
 }
 
@@ -358,7 +372,6 @@ p
     width: 100%;
 }
 
-
 nav
 {
     position: relative;
@@ -366,6 +379,7 @@ nav
 
 #cara
 {
+    width: auto;
     max-width: 15%;
     max-height: 15%;
     border-radius: 500px;
@@ -395,18 +409,17 @@ nav
 
 .sobremi
 {
-    min-width: 80%;
-    max-width: 80%;
-    height: 400px;
+    width: 80%;
+    min-height: 400px;
     position: relative;
     align-content: center;
     overflow: hidden;
+    isolation: isolate;
     box-shadow: rgba(255, 255, 255, 0.822) 0px 0px 8px;
     border-radius: 50px;
     margin: auto;
     transition: all ease 0.6s, text-shadow 0s;
     color: rgb(0, 0, 0);
-    
     margin-bottom: 4%;
 }
 
@@ -414,9 +427,9 @@ nav
 {
     box-shadow: rgba(255, 255, 255, 0.822) 0px 0px 20px;
     text-shadow: /* le da sombra en distintas direcciones para que parezca que tiene borde */
-    1px 0 0 rgba(255, 255, 255, 0.426),    
-    -1px 0 0 rgb(255, 255, 255, 0.426),  
-    0 1px 0 rgb(255, 255, 255, 0.426),   
+    1px 0 0 rgba(255, 255, 255, 0.426),
+    -1px 0 0 rgb(255, 255, 255, 0.426),
+    0 1px 0 rgb(255, 255, 255, 0.426),
     0 -1px 0 rgb(255, 255, 255, 0.426);
 }
 
@@ -425,7 +438,7 @@ nav
     transition: all ease 0.4s;
     position: absolute;
     top: -45%;
-    left: 0%;
+    left: 0;
     width: 100%;
     z-index: -10;
 }
@@ -483,4 +496,147 @@ nav
 #hobbies img
 {
     top: -75%
+}
+
+
+/* tablet */
+@media (max-width: 900px)
+{
+    .sobremi
+    {
+        min-width: 90%;
+        max-width: 90%;
+        height: auto;
+        min-height: 400px;
+        isolation: isolate;
+    }
+
+    .sobremi img, #hobbies img
+    {
+        top: 0;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #quiensoy, #estudios, #hobbies
+    {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .experiencia-seccion p
+    {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    /* pone los logos abajo del texto */
+    .logosexp
+    {
+        position: static;
+        width: 100%;
+        padding: 1rem 0;
+        text-align: center;
+    }
+
+    #cara
+    {
+        max-width: 25%;
+    }
+
+    /* para que los botones no se salgan de la pantalla */
+    .cambiarcolor, #idioma
+    {
+        position: relative;
+        top: auto;
+        left: auto;
+        display: inline-block;
+        margin: 0.5rem 0.75rem;
+        vertical-align: middle;
+    }
+}
+
+
+/* para celular */
+@media (max-width: 600px)
+{
+    header a
+    {
+        font-size: 105%;
+        margin: 0.25rem 0.5rem;
+    }
+
+    .navsecundario
+    {
+        padding: 0.75rem 0.5rem;
+    }
+
+    .navsecundario a
+    {
+        margin: 0.35rem 0.5rem;
+    }
+
+    section
+    {
+        font-size: 105%;
+    }
+
+    .nombre
+    {
+        padding-bottom: 55%;
+    }
+
+    .nombre h1
+    {
+        font-size: 17vw;
+    }
+
+    #eric
+    {
+        right: 28%;
+    }
+
+    #nach
+    {
+        top: 40%;
+        right: 6%;
+    }
+
+    .sobremi
+    {
+        width: 92%;
+        border-radius: 30px;
+        padding: 1.5rem 1rem;
+    }
+
+    #cara
+    {
+        max-width: 35%;
+    }
+
+    ul li
+    {
+        margin-left: 6%;
+        margin-right: 3%;
+    }
+}
+
+
+/* para pantallas tactiles que no tienen hover */
+@media (hover: none)
+{
+    .sobremi p, .sobremi a
+    {
+        color: #000;
+    }
+
+    .sobremi
+    {
+        text-shadow: 0 0 4px #fff, 0 0 8px #fff;
+    }
+
+    .sobremi img
+    {
+        filter: blur(5px);
+    }
 }
