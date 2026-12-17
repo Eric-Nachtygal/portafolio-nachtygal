@@ -1,5 +1,4 @@
 - Mejorar imagenes del index
-- Hacerla responsive (aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa)
 - Video otras canciones (grabar cancion real)
 
 HECHO:
@@ -12,3 +11,4 @@ HECHO:
 - Cambiar proyectos de completados y en proceso a software y musica
 - Proyectos: Software (Khaos Doom, Shoot N Dodge, Proyectos en C#, Xenochron, Portafolio) y musica (ost de kd, ost de snd, xenochron, otros)
 - Ingles
+- Hacerla responsive (aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa)
